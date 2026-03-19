@@ -36,11 +36,13 @@ public class System_hospitalier {
     private String analyserRequete(Requête requête) {
         
         return "requête analysée";
+        // reçoit la requête du patient et l'analyse pour déterminer le type de traitement nécessaire
     }
 
     private String comparerDonnes() {
         
         return "Cluster trouvé";
+        // compare les données du patient avec les données existantes dans le système pour trouver le traitement le plus adapté
     }
 
 }
